@@ -1,0 +1,11 @@
+{
+  "name": "magpie-opencode-desktop-plug-in",
+  "version": "0.1.0",
+  "description": "OpenCode 桌面客户端模型反代：使用本机桌面版登录态（~/.local/share/opencode），spawn opencode-cli run 对话，无需任何登录输入",
+  "main": "./opencode.mjs",
+  "type": "module",
+  "magpie": {
+    "icon": "https://opencode.ai/favicon-v3.ico",
+    "maxConcurrency": 2
+  }
+}
